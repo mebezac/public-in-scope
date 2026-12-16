@@ -9,3 +9,5 @@ This small Python example adds up apples across three entries.
 | Honeycrisp | 14 |
 
 Run `python3 tally.py` to see `Orchard Log - 34 apples`.
+
+Run `python3 -B test_tally.py` to check the sample and empty inputs.
